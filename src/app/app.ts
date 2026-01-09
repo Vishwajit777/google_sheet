@@ -1,12 +1,6 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+// Legacy module - no runtime exports. Kept for reference.
+// This file intentionally contains no imports to avoid analyzer warnings.
 
-@Component({
-  selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.scss'
-})
-export class App {
-  protected readonly title = signal('google_sheet');
+class AppComponent_LEGACY {
+  // Reference implementation retained for history.
 }
